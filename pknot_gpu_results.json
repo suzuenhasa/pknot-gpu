@@ -1,0 +1,9 @@
+{
+  "rnas": [
+    {"name": "BWYV Frameshift Pseudoknot", "pdb": "PDB 437D", "L": 27, "nested_mfe": -8.10, "nested_f1": 0.7692, "pk_mfe": -12.90, "pk_f1": 0.5882, "pk_sens": 0.6250, "pk_ppv": 0.5556, "gpu_ms": 0.060, "pk_evals": 22, "cpu_ms": 0.00, "speedup_1t": 0.0, "parity_err": 0.00e+00},
+    {"name": "MMTV Frameshift Pseudoknot", "pdb": "PDB 1RNK", "L": 34, "nested_mfe": -12.20, "nested_f1": 0.7368, "pk_mfe": -19.90, "pk_f1": 1.0000, "pk_sens": 1.0000, "pk_ppv": 1.0000, "gpu_ms": 0.092, "pk_evals": 123, "cpu_ms": 0.00, "speedup_1t": 0.0, "parity_err": 0.00e+00},
+    {"name": "SRV-1 Frameshift Pseudoknot", "pdb": "PDB 1E95", "L": 36, "nested_mfe": -12.40, "nested_f1": 0.6667, "pk_mfe": -22.40, "pk_f1": 1.0000, "pk_sens": 1.0000, "pk_ppv": 1.0000, "gpu_ms": 0.080, "pk_evals": 111, "cpu_ms": 0.00, "speedup_1t": 0.0, "parity_err": 0.00e+00},
+    {"name": "Human Telomerase RNA Pseudoknot", "pdb": "PDB 1YMO", "L": 47, "nested_mfe": -12.90, "nested_f1": 0.6667, "pk_mfe": -23.00, "pk_f1": 1.0000, "pk_sens": 1.0000, "pk_ppv": 1.0000, "gpu_ms": 0.116, "pk_evals": 1422, "cpu_ms": 0.00, "speedup_1t": 0.0, "parity_err": 0.00e+00},
+    {"name": "SARS-CoV-2 Frameshift Pseudoknot", "pdb": "PDB 6XRZ", "L": 74, "nested_mfe": -24.70, "nested_f1": 0.8837, "pk_mfe": -28.40, "pk_f1": 1.0000, "pk_sens": 1.0000, "pk_ppv": 1.0000, "gpu_ms": 0.198, "pk_evals": 8261, "cpu_ms": 7.89, "speedup_1t": 39.9, "parity_err": 0.00e+00}
+  ]
+}

@@ -1,0 +1,6 @@
+pknot_gpu
+*.bin
+*.o
+data/
+__pycache__/
+*.pyc
